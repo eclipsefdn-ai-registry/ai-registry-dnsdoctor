@@ -1,0 +1,9 @@
+{
+  "serverId": "dev.dnsdoctor/dns-doctor",
+  "date": "2026-12-10",
+  "config": {
+    "type": "streamable-http",
+    "url": "https://dnsdoctor.dev/mcp",
+    "notes": "No API key or setup is needed for the scan, lookup and record tools. The monitoring tools need a DNS Doctor account, which the client connects through OAuth when one of them is first used."
+  }
+}
