@@ -1,0 +1,7 @@
+{
+  "id": "dnsdoctor",
+  "name": "DNS Doctor",
+  "description": "DNS Doctor checks and fixes email authentication and DNS for a domain: SPF, DKIM, DMARC, mail routing, blacklists and domain or certificate expiry, with DMARC monitoring.",
+  "website": "https://dnsdoctor.dev",
+  "color": "#0F766E"
+}
